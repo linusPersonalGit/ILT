@@ -1,0 +1,8 @@
+{	
+"name": "real-time-quiz-engine",	
+"version": "1.0.0",	
+"description": "Serverless WebSocket implementation for ILT quiz system.",	
+"dependencies": {	
+"aws-sdk": "SOME VERSION"	
+}	
+}
